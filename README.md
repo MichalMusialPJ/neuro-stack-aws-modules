@@ -14,6 +14,7 @@ is self-contained, and is documented with [terraform-docs](https://terraform-doc
 | [`kms`](./kms) | Customer-managed KMS key with a flexible, statement-based key policy. |
 | [`gh_oidc`](./gh_oidc) | GitHub Actions OIDC provider + IAM role for keyless CI/CD authentication. |
 | [`iam`](./iam) | IAM role with flexible trust (IRSA, AWS service, IAM principal, or custom policy) and inline/managed policy attachments. |
+| [`scheduler`](./scheduler) | EventBridge Scheduler schedule that invokes a Lambda function on a cron or rate expression. |
 
 See each module's `README.md` for its full inputs, outputs, and resources.
 
