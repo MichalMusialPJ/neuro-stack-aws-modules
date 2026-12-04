@@ -15,6 +15,10 @@ is self-contained, and is documented with [terraform-docs](https://terraform-doc
 | [`gh_oidc`](./gh_oidc) | GitHub Actions OIDC provider + IAM role for keyless CI/CD authentication. |
 | [`iam`](./iam) | IAM role with flexible trust (IRSA, AWS service, IAM principal, or custom policy) and inline/managed policy attachments. |
 | [`lambda`](./lambda) | Lambda function from a local directory with execution role, log group and optional invoke permissions. |
+| [`s3`](./s3) | Private S3 bucket with encryption, versioning, TLS-only policy and optional lifecycle rules. |
+| [`rds`](./rds) | RDS instance (MySQL by default) with DB subnet group, security group, optional parameter group and backups. |
+| [`ec2`](./ec2) | Single EC2 instance with security group, optional Elastic IP, IMDSv2 and encrypted root volume (SSM-friendly). |
+| [`efs`](./efs) | Encrypted EFS file system with mount targets, NFS security group, backups and optional access points. |
 
 See each module's `README.md` for its full inputs, outputs, and resources.
 
