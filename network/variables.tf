@@ -45,6 +45,18 @@ variable "instance_tenancy" {
   default     = "default"
 }
 
+variable "enable_dns_support" {
+  description = "(Optional) Enable DNS resolution in the VPC"
+  type        = bool
+  default     = true
+}
+
+variable "enable_dns_hostnames" {
+  description = "(Optional) Enable DNS hostnames in the VPC. Required for EFS DNS names (mounts) and for EKS"
+  type        = bool
+  default     = true
+}
+
 variable "name" {
   description = "(Required) Name to be used on all the resources as identifier"
   type        = string
